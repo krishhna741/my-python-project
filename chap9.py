@@ -33,19 +33,19 @@
 ##-Parameter: PAramenters are the value which is acceptied will calling the function. 
 ##-Argument: Argument are the value you provide to parameter while calling the function.
 
-##-Positional Arguments..
+'''##-Positional Arguments..'''
 def multiple(a,b,c,d):
     print(a*b*c*d)
 
 multiple(2,2,2,2)
 
-##-defult Arguments..
+'''##-defult Arguments..'''
 def add(a,b,c = 12):
     print(a+b+c)
 
 add(23,10)
 
-##-Keyword Arguments..
+'''##-Keyword Arguments..'''
 def sub(a,b):
     print(a-b)
 
