@@ -101,12 +101,103 @@
 # }
 # print(person)
 
-bank_Ac = {"AC_1":{"ac_name" : "Krishna", "ac_no" : "001"},"AC_2":{"ac_name" : "Vinod","ac_no" : "002"}}
+'''there are two approches one is vennila & the second is methods approch [some methods:- fromkeys]'''
+# bank_Ac = {"AC_1":{"ac_name" : "Krishna", "ac_no" : "001"},"AC_2":{"ac_name" : "Vinod","ac_no" : "002"}}
 
-print(bank_Ac)
-print((bank_Ac["AC_2"]["ac_no"]))
+# print(bank_Ac)
+# print((bank_Ac["AC_2"]["ac_no"]))
 
-bank_Ac.fromkeys()
+# aditionalInfo = bank_Ac.fromkeys(["ph.no","user_id"], 99318403741)
+# print(aditionalInfo)
+
+'''Another Example'''
+# person = {
+#     "name" : "Krishna",
+#     "age" : 21,
+#     "Phone.No" : 9318403741,
+#     "Email" : "krishna.thakur@mobilise.co.in"
+# }
+
+# print(person.get('name'))
+# print(person["name"])
+
+# print((person.items()))
+
+# print(person.keys())
+
+# print(person.values())
+
+# print(person.pop("age"))
+# print(person)
+
+# print(person.popitem())
+# print(person)
+
+# print(person.setdefault("adrees", "faridabad"))
+# print(person)
+
+
+'''Q1.Merge two dictionaries into one.'''
+
+# person = {
+#     "name" : "Krishna",
+#     "age" : 21,
+#     "Phone.No" : 9318403741,
+#     "Email" : "krishna.thakur@mobilise.co.in"
+# }
+# student = {
+#     "course" : "B.Tech",
+#     "Branch" : "CSE",
+#     "Roll.No" : "22cse22"
+# }
+
+# person.update(student)
+# print(person)
+
+'''Another appproch'''
+
+# for i in student:
+#     person[i] = student[i]
+
+# print(person)
+
+
+
+'''Q2.Sum all values in a dictionary.'''
+
+# a = {"a":10,"b":20,"c":30}
+# sum = 0
+
+# for i in a:
+#     sum = sum + a[i]
+# print(sum)
+
+'''Q3.Count the frequency of each element in a list using a dictionary.'''
+
+# a = ["a","b","a","c","b","a"]
+# feq = {}
+
+# for i in a:
+#     if i in feq:
+#         feq[i] += 1
+#     else:
+#         feq[i] = 1
+
+# print(feq)
+
+'''Q4.Combine two dicts, adding values for common keys.'''
+
+# d1={"a":5,"b":3}
+# d2={"b":4,"c":2}
+
+# for i in d2:
+#     if i in d1:
+#         d1[i] = d2[i] + d1[i]
+#     else:
+#         d1[i] = d2[i]
+
+# print(d1)
+
 
 
 
