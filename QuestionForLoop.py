@@ -228,31 +228,27 @@ Accept temperature in °C and print a description.'''
 
 # '''##input: 7, output: 0112358'''
 
-n = int(input("Enter the nth term:- "))
+# n = int(input("Enter the nth term:- "))
 
-a = 0
-b = 1 
+# a = 0
+# b = 1 
 
-for i in range(1, n+1, 1):
-    print(a)
-    next = a+b
-    a = b
-    b = next
+# for i in range(1, n+1, 1):
+#     print(a)
+#     next = a+b
+#     a = b
+#     b = next
 
 '''----another----'''
-n = int(input("Enter the number of terms: "))
+# n = int(input("Enter the number of terms: "))
 
-a = 0
-b = 1
+# a = 0
+# b = 1
 
-for i in range(n):
-    print(a, end=" ")
+# for i in range(n):
+#     print(a, end=" ")
 
-    next_number = a + b
+#     next_number = a + b
 
-    a = b
-    b = next_number
-
-
-
-
+#     a = b
+#     b = next_number
