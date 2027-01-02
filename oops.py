@@ -347,24 +347,24 @@
 
 '''overriding'''
 
-class animal:
-    def __init__(self, name):
-        self.name = name
+# class animal:
+#     def __init__(self, name):
+#         self.name = name
 
-    def details(self):
-        print(f"your name is {self.name}")
+#     def details(self):
+#         print(f"your name is {self.name}")
 
-class human(animal):
-    def __init__(self, name):
-        super().__init__(name)
+# class human(animal):
+#     def __init__(self, name):
+#         super().__init__(name)
 
-    def details(self):
-        print(f"name is {self.name}")
+#     def details(self):
+#         print(f"name is {self.name}")
 
-obj = human("krishh")
+# obj = human("krishh")
 
-print(obj.name)
-obj.details()  #they always call the child class function override the function of parent class.
+# print(obj.name)
+# obj.details()  #they always call the child class function override the function of parent class.
 
 
 '''Method overloading'''
@@ -423,6 +423,35 @@ obj.details()  #they always call the child class function override the function 
 
 
 """----- 9. Abstraction ----"""
+
+from abc import ABC, abstractmethod
+
+class enforce(ABC):
+
+    @abstractmethod
+    def EnginStart():
+        pass
+
+
+class Bike(enforce):
+    def EnginStart():
+        pass
+    
+
+class Car(enforce):
+    def EnginStart():
+        pass
+
+class Truck(enforce):
+    def EnginStart():
+        pass
+
+
+obj1 = Bike()
+obj1 = Car()
+obj1 = Truck()
+
+'''------------------------------------------------'''
 
 # from abc import ABC, abstractmethod
 
@@ -723,4 +752,35 @@ obj.details()  #they always call the child class function override the function 
 # # Static Method
 # print(e2.salary)
 
-    
+
+""" Dunder Method in python """
+
+# class numbers:
+#     def __init__(self, num):
+#         self.num = num 
+
+#     def __add__(self, other):
+#         return self.num + other.num
+
+#     def __eq__(self, value):
+#         return self.num == value.num
+
+# num1 = numbers(30)
+# num2 = numbers(30)
+
+# print(num1 + num2)
+
+# print(num1 == num2)
+
+         
+'''simple example --------'''
+
+# a = 12 
+
+# print(type(a))
+# print(dir(a))
+
+# a = 12
+# b = 15
+# print(a+b)
+# print(dir(a+b))
